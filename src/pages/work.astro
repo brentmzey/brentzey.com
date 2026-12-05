@@ -31,6 +31,24 @@ const projects = [
 
 const customSites = [
   {
+    title: "Old St. Mary's — Notes of Gratitude",
+    description: "A parish volunteer-appreciation platform for Old St. Mary's Catholic Church in Chicago, a Paulist Fathers ministry — gathering gratitude notes ahead of their Volunteer Appreciation Event via web form, printable PDF, or Google Form.",
+    link: "https://osm-appreciates.com/",
+    type: "Community / Nonprofit"
+  },
+  {
+    title: "Wizard's Chess 3D",
+    description: "An immersive 3D chess and 8-game 'Sanctuary Arcade' suite staged in a Gothic basilica, with Minimax, neural, and Gemini Nano AI opponents plus real-time multiplayer.",
+    link: "https://web-chess-app.netlify.app",
+    type: "Game / Interactive"
+  },
+  {
+    title: "Zero-Lag Party",
+    description: "A lag-free party game where a TV/host screen and every phone stay in sync over Server-Sent Events, with no screen-sharing required.",
+    link: "https://zero-lag-party.netlify.app",
+    type: "Game / Interactive"
+  },
+  {
     title: "Jenny Lungo",
     description: "Professional site for a master fade expert and hairstyle specialist in Chicago's Loop.",
     link: "https://jennylungo.hair/",
@@ -67,13 +85,44 @@ const customSites = [
       </p>
     </section>
 
+    {/* Custom Built Sites Teaser */}
+    <section class="space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="space-y-2">
+          <h2 class="text-3xl font-bold uppercase tracking-widest text-[var(--text-primary)]">Custom Built Solutions</h2>
+          <div class="w-24 h-1 bg-gradient-to-r from-synth-cyan to-synth-blue rounded-full" aria-hidden="true"></div>
+        </div>
+        <a href="/showcase" class="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-synth-cyan hover:text-white transition-colors group">
+          View Visual Showcase <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        {customSites.map(site => (
+          <a href={site.link} target="_blank" rel="noopener noreferrer" class="group flex items-start p-6 rounded-3xl bg-[var(--card-bg)] border border-[var(--border-color)] hover:border-synth-cyan/50 transition-all hover:synth-glow-cyan" aria-label={`Visit ${site.title} website`}>
+            <div class="p-3 rounded-2xl bg-synth-cyan/10 text-synth-cyan mr-4 mt-1 group-hover:scale-110 transition-transform" aria-hidden="true">
+              <MonitorSmartphone class="w-6 h-6" />
+            </div>
+            <div class="flex-grow">
+              <div class="flex items-center gap-2 mb-2 flex-wrap">
+                <h3 class="text-lg font-bold group-hover:text-synth-cyan transition-colors leading-tight">{site.title}</h3>
+                <span class="text-[10px] text-synth-cyan font-bold uppercase bg-synth-cyan/10 px-2 py-0.5 rounded-full">{site.type}</span>
+              </div>
+              <p class="text-[var(--text-secondary)] text-sm leading-relaxed">{site.description}</p>
+            </div>
+            <ExternalLink class="w-4 h-4 text-[var(--text-secondary)] group-hover:text-synth-cyan ml-2 flex-shrink-0 mt-1" aria-hidden="true" />
+          </a>
+        ))}
+      </div>
+    </section>
+
     {/* Open Source */}
     <section class="space-y-8">
       <div class="space-y-2">
         <h2 class="text-3xl font-bold uppercase tracking-widest text-[var(--text-primary)]">Open Source & Projects</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-synth-pink to-synth-purple rounded-full" aria-hidden="true"></div>
       </div>
-      
+
       <div class="grid md:grid-cols-2 gap-6">
         {projects.map(project => (
           <a href={project.link} target="_blank" rel="noopener noreferrer" class="group p-6 rounded-3xl bg-[var(--card-bg)] border border-[var(--border-color)] hover:border-synth-pink/50 transition-all flex flex-col h-full hover:synth-glow-pink" aria-label={`View ${project.title} on GitHub`}>
@@ -92,37 +141,6 @@ const customSites = [
                 </span>
               ))}
             </div>
-          </a>
-        ))}
-      </div>
-    </section>
-
-    {/* Custom Built Sites Teaser */}
-    <section class="space-y-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div class="space-y-2">
-          <h2 class="text-3xl font-bold uppercase tracking-widest text-[var(--text-primary)]">Custom Built Solutions</h2>
-          <div class="w-24 h-1 bg-gradient-to-r from-synth-cyan to-synth-blue rounded-full" aria-hidden="true"></div>
-        </div>
-        <a href="/showcase" class="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-synth-cyan hover:text-white transition-colors group">
-          View Visual Showcase <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-        </a>
-      </div>
-      
-      <div class="grid md:grid-cols-2 gap-6">
-        {customSites.slice(0, 4).map(site => (
-          <a href={site.link} target="_blank" rel="noopener noreferrer" class="group flex items-start p-6 rounded-3xl bg-[var(--card-bg)] border border-[var(--border-color)] hover:border-synth-cyan/50 transition-all hover:synth-glow-cyan" aria-label={`Visit ${site.title} website`}>
-            <div class="p-3 rounded-2xl bg-synth-cyan/10 text-synth-cyan mr-4 mt-1 group-hover:scale-110 transition-transform" aria-hidden="true">
-              <MonitorSmartphone class="w-6 h-6" />
-            </div>
-            <div class="flex-grow">
-              <div class="flex items-center gap-2 mb-2 flex-wrap">
-                <h3 class="text-lg font-bold group-hover:text-synth-cyan transition-colors leading-tight">{site.title}</h3>
-                <span class="text-[10px] text-synth-cyan font-bold uppercase bg-synth-cyan/10 px-2 py-0.5 rounded-full">{site.type}</span>
-              </div>
-              <p class="text-[var(--text-secondary)] text-sm leading-relaxed">{site.description}</p>
-            </div>
-            <ExternalLink class="w-4 h-4 text-[var(--text-secondary)] group-hover:text-synth-cyan ml-2 flex-shrink-0 mt-1" aria-hidden="true" />
           </a>
         ))}
       </div>

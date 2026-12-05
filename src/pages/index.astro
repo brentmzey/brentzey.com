@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { Github, Mail, Sparkles, Code2, Coffee, Camera, ExternalLink, User } from 'lucide-react';
+import { Github, Mail, Sparkles, Code2, Coffee, Camera, ExternalLink, User, MonitorSmartphone } from 'lucide-react';
 ---
 
 <Layout title="Brent Zey - Software Engineer">
@@ -52,6 +52,30 @@ import { Github, Mail, Sparkles, Code2, Coffee, Camera, ExternalLink, User } fro
           <span class="relative flex items-center justify-center gap-2"><Mail class="w-4 h-4 sm:w-5 sm:h-5 text-synth-cyan" aria-hidden="true"/> Connect</span>
         </a>
       </div>
+    </section>
+
+    {/* Custom Built Solutions — Featured */}
+    <section class="relative z-10 reveal-on-scroll">
+      <a href="/showcase" class="group block p-8 sm:p-10 rounded-3xl bg-[var(--card-bg)] border border-synth-cyan/30 hover:border-synth-cyan/60 hover:synth-glow-cyan transition-all overflow-hidden relative" aria-label="View Custom Built Solutions showcase">
+        <div class="absolute -inset-1 bg-gradient-to-r from-synth-cyan/10 via-synth-blue/10 to-synth-purple/10 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 -z-10" aria-hidden="true"></div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-6">
+          <div class="p-4 rounded-2xl bg-synth-cyan/10 text-synth-cyan group-hover:scale-110 transition-transform shrink-0 self-start" aria-hidden="true">
+            <MonitorSmartphone class="w-8 h-8 sm:w-10 sm:h-10" />
+          </div>
+          <div class="flex-grow space-y-2">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-wider">Custom Built Solutions</h2>
+              <span class="text-[10px] text-synth-cyan font-bold uppercase bg-synth-cyan/10 px-2 py-0.5 rounded-full">Featured</span>
+            </div>
+            <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+              Production sites and apps built end-to-end for real clients and communities — including <span class="text-synth-cyan font-semibold">osm-appreciates.com</span>, a volunteer-appreciation platform for Old St. Mary's Catholic Church, plus client portfolios, a craft-beverage storefront, and real-time multiplayer games.
+            </p>
+            <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-black uppercase tracking-[0.2em] text-synth-cyan group-hover:text-white transition-colors pt-2">
+              View Showcase <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+            </span>
+          </div>
+        </div>
+      </a>
     </section>
 
     {/* Navigation Grid */}
